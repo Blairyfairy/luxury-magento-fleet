@@ -1,0 +1,13 @@
+route53_zone_id = "Z000000000000"
+container_image = "111122223333.dkr.ecr.us-east-1.amazonaws.com/magento-fleet:2026.07"
+brands = {
+  maison-aurelia = {
+    domain              = "maison-aurelia.example.com"
+    store_code          = "maison_aurelia"
+    display_name        = "Maison Aurelia"
+    primary_color       = "#16120F"
+    accent_color        = "#C9A96E"
+    logo_s3_key         = "brands/maison-aurelia/logo.svg"
+    acm_certificate_arn = "arn:aws:acm:us-east-1:111122223333:certificate/replace-me"
+  }
+}

@@ -1,0 +1,19 @@
+slug: maison-aurelia
+website_code: maison_aurelia
+store_group_code: maison_aurelia_group
+store_code: maison_aurelia_en_us
+domain: maison-aurelia.example.com
+display_name: Maison Aurelia
+locale: en_US
+currency: USD
+theme:
+  primary: "#16120F"
+  accent: "#C9A96E"
+  background: "#F7F3EE"
+  heading_font: "Cormorant Garamond"
+  body_font: "Inter"
+  logo_s3_key: brands/maison-aurelia/logo.svg
+catalog:
+  source: s3
+  prefix: canonical/current/
+  shared_inventory: true
